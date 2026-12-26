@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+      'Helvetica Neue', Arial, 'Noto Sans', 'Liberation Sans', sans-serif;
+    line-height: 1.5;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    @apply bg-neutral-950 text-neutral-100;
+  }
+}
+
+/* Minimal markdown styling shared across cards */
+.markdown-content {
+  @apply text-sm leading-6 text-neutral-100;
+}
+
+.markdown-content p {
+  @apply mb-3 last:mb-0;
+}
+
+.markdown-content h1,
+.markdown-content h2,
+.markdown-content h3,
+.markdown-content h4 {
+  @apply mt-5 mb-2 font-semibold text-neutral-50;
+}
+
+.markdown-content ul,
+.markdown-content ol {
+  @apply mb-3 pl-5;
+}
+
+.markdown-content li {
+  @apply my-1;
+}
+
+.markdown-content pre {
+  @apply mb-3 overflow-x-auto rounded-lg bg-neutral-900/70 p-3 text-xs;
+}
+
+.markdown-content code {
+  @apply rounded bg-neutral-900/70 px-1 py-0.5 font-mono text-[0.85em];
+}
+
+.markdown-content pre code {
+  @apply bg-transparent p-0;
+}
+
+.markdown-content blockquote {
+  @apply mb-3 border-l-2 border-neutral-800 pl-4 text-neutral-300;
+}

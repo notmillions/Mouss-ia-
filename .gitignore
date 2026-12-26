@@ -1,0 +1,32 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Keys and secrets
+.env
+
+# Data files
+data/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+# Local runtime and private exports
+.env.*
+!.env.example
+**/.env
+**/data/
+**/conversations/
+node_modules/
+.venv*/
+*.log
+.DS_Store
+*.jsonl
